@@ -1,1 +1,2 @@
 __version__ = "0.27.0+libraw.e419de08"
+libraw_source_commit = "e419de08001de28ae6988ecb22df47e52b9c5eaa"

@@ -43,7 +43,7 @@ if TYPE_CHECKING:
         NotSupportedError,
     )
 
-from ._version import __version__
+from ._version import __version__, libraw_source_commit
 
 import rawpy._rawpy
 globals().update({k:v for k,v in rawpy._rawpy.__dict__.items() if not k.startswith('_')})
